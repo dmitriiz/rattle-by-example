@@ -1,0 +1,11 @@
+{
+  "file_types": {
+    "Rust": ["rt"]
+  },
+  "languages": {
+    "Rust": {
+      "enable_language_server": false,
+      "format_on_save": "off"
+    }
+  }
+}
